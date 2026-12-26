@@ -110,6 +110,6 @@ M_Green -> M_Yellow -> All_Red1 -> W_Green -> All_Red2 -> M_Green
 ```
 
 All of this can be observed clearly in the waveform and is also verified by the self-checking testbench, where all cases have passed and been verified. This can be observed in Figure 4.
-![Figure 3: Self-checking testbench.](images/testbench_results.pngg)
+![Figure 3: Self-checking testbench.](images/testbench_results.png)
 
 The self-checking testbench was implemented by creating a task that takes the actual states, main light, side light, and walk values and compares them with the expected values for each of the 20 tested cases. If any of the values don't match, the case fails and the program finishes. However, if it passes, it moves on to the next test case.
